@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Predictive Maintenance - HMS</title>
+</head>
+<body>
+
+    <h2>Equipment Failure Risk Predictor 🏥</h2>
+    <p>Input the latest sensor and usage data to check the risk of equipment failure.</p>
+
+    <form id="prediction-form">
+        <div>
+            <label for="hours">Usage Hours (Total):</label>
+            <input type="number" id="hours" value="2500" required>
+        </div>
+        <div>
+            <label for="power">Avg Power Usage (kW):</label>
+            <input type="number" step="0.1" id="power" value="15.5" required>
+        </div>
+        <div>
+            <label for="temp_var">Temperature Variance (°C):</label>
+            <input type="number" step="0.1" id="temp_var" value="1.2" required>
+        </div>
+        <button type="submit">Get Risk Prediction</button>
+    </form>
+
+    <hr>
+
+    <h3>Prediction Result:</h3>
+    <div id="result">
+        <p>Input data and click the button to see the predicted risk.</p>
+    </div>
+
+    <script src="hms_ai_interface.js"></script>
+
+</body>
+</html>
